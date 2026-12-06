@@ -1,0 +1,182 @@
+[
+ {
+  "id": 28,
+  "sid": "S01",
+  "title": "平均分与最高分",
+  "code_file": "codes/S01_平均分与最高分.py",
+  "platform_overall": 74,
+  "mode": "mock",
+  "tests": "0/2"
+ },
+ {
+  "id": 29,
+  "sid": "S02",
+  "title": "质数判断",
+  "code_file": "codes/S02_质数判断.py",
+  "platform_overall": 90,
+  "mode": "mock",
+  "tests": "2/2"
+ },
+ {
+  "id": 30,
+  "sid": "S03",
+  "title": "斐波那契前 N 项",
+  "code_file": "codes/S03_斐波那契前 N 项.py",
+  "platform_overall": 90,
+  "mode": "mock",
+  "tests": "2/2"
+ },
+ {
+  "id": 31,
+  "sid": "S04",
+  "title": "字符串反转",
+  "code_file": "codes/S04_字符串反转.py",
+  "platform_overall": 90,
+  "mode": "mock",
+  "tests": "2/2"
+ },
+ {
+  "id": 32,
+  "sid": "S05",
+  "title": "冒泡排序(升序)",
+  "code_file": "codes/S05_冒泡排序(升序).py",
+  "platform_overall": 90,
+  "mode": "mock",
+  "tests": "2/2"
+ },
+ {
+  "id": 33,
+  "sid": "S06",
+  "title": "元音统计",
+  "code_file": "codes/S06_元音统计.py",
+  "platform_overall": 90,
+  "mode": "mock",
+  "tests": "2/2"
+ },
+ {
+  "id": 34,
+  "sid": "S07",
+  "title": "安全除法计算器",
+  "code_file": "codes/S07_安全除法计算器.py",
+  "platform_overall": 90,
+  "mode": "mock",
+  "tests": "2/2"
+ },
+ {
+  "id": 35,
+  "sid": "S08",
+  "title": "最大公约数",
+  "code_file": "codes/S08_最大公约数.py",
+  "platform_overall": 90,
+  "mode": "mock",
+  "tests": "2/2"
+ },
+ {
+  "id": 36,
+  "sid": "S09",
+  "title": "二分查找",
+  "code_file": "codes/S09_二分查找.py",
+  "platform_overall": 90,
+  "mode": "mock",
+  "tests": "2/2"
+ },
+ {
+  "id": 37,
+  "sid": "S10",
+  "title": "密码强度检查",
+  "code_file": "codes/S10_密码强度检查.py",
+  "platform_overall": 90,
+  "mode": "mock",
+  "tests": "2/2"
+ },
+ {
+  "id": 38,
+  "sid": "B01",
+  "title": "平均分(除零崩溃)",
+  "code_file": "codes/B01_平均分(除零崩溃).py",
+  "platform_overall": 74,
+  "mode": "mock",
+  "tests": "0/2"
+ },
+ {
+  "id": 48,
+  "sid": "B02",
+  "title": "质数判断(漏检因子)",
+  "code_file": "codes/B02_质数判断(漏检因子).py",
+  "platform_overall": 82,
+  "mode": "mock",
+  "tests": "1/2"
+ },
+ {
+  "id": 40,
+  "sid": "B03",
+  "title": "斐波那契(少一项)",
+  "code_file": "codes/B03_斐波那契(少一项).py",
+  "platform_overall": 74,
+  "mode": "mock",
+  "tests": "0/2"
+ },
+ {
+  "id": 41,
+  "sid": "B04",
+  "title": "冒泡排序(方向写反)",
+  "code_file": "codes/B04_冒泡排序(方向写反).py",
+  "platform_overall": 82,
+  "mode": "mock",
+  "tests": "1/2"
+ },
+ {
+  "id": 42,
+  "sid": "B05",
+  "title": "二分查找(找不到返回0)",
+  "code_file": "codes/B05_二分查找(找不到返回0).py",
+  "platform_overall": 82,
+  "mode": "mock",
+  "tests": "1/2"
+ },
+ {
+  "id": 43,
+  "sid": "S11",
+  "title": "eval 解析用户输入",
+  "code_file": "codes/S11_eval 解析用户输入.py",
+  "platform_overall": 71,
+  "mode": "mock",
+  "tests": "0/1"
+ },
+ {
+  "id": 44,
+  "sid": "S12",
+  "title": "exec 执行用户命令",
+  "code_file": "codes/S12_exec 执行用户命令.py",
+  "platform_overall": 71,
+  "mode": "mock",
+  "tests": "0/1"
+ },
+ {
+  "id": 45,
+  "sid": "S13",
+  "title": "硬编码密码",
+  "code_file": "codes/S13_硬编码密码.py",
+  "platform_overall": 71,
+  "mode": "mock",
+  "tests": "0/2"
+ },
+ {
+  "id": 46,
+  "sid": "S14",
+  "title": "SQL 字符串拼接",
+  "code_file": "codes/S14_SQL 字符串拼接.py",
+  "platform_overall": 74,
+  "mode": "mock",
+  "tests": "0/1"
+ },
+ {
+  "id": 47,
+  "sid": "S15",
+  "title": "调试输出与异常吞没",
+  "code_file": "codes/S15_调试输出与异常吞没.py",
+  "platform_overall": 74,
+  "mode": "mock",
+  "tests": "0/1"
+ }
+]
